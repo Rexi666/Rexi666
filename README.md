@@ -4,8 +4,8 @@
   <img src="https://rexi666.github.io/web/images/logo-circular.png" width="150" alt="Rexi Logo">
 </p>
 
-### 🛠️ Minecraft Developer & SysAdmin
-Cuento con una amplia experiencia en la **creación, desarrollo y administración de servidores de Minecraft**. Me apasiona optimizar entornos de juego y desarrollar soluciones técnicas personalizadas para comunidades.
+### 🛠️ Minecraft Developer & Admin
+Cuento con una amplia experiencia en la **creación, desarrollo y administración de servidores de Minecraft**.
 
 ---
 
@@ -16,13 +16,8 @@ Cuento con una amplia experiencia en la **creación, desarrollo y administració
 
 ### 🛠️ Tecnologías y Herramientas
 - **Minecraft Dev:** Spigot/Paper API, BungeeCord/Velocity, Configuración de Plugins.
-- **Gestión:** Administración de redes de servidores (Networks), optimización de recursos y bases de datos.
-- **Web:** HTML/CSS (puedes verlo en mi sitio personal).
-
-### 📈 Mis Estadísticas de GitHub
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=rexi666&show_icons=true&theme=radical" alt="Estadísticas de rexi666" />
-</p>
+- **Gestión:** Desarrollo y Administración de Servidores y Networks.
+- **Web:** HTML/CSS (puedes verlo en mi [web personal](https://rexi666.github.io/web/)).
 
 ### 📬 Contacto & Redes
 ¡Si tienes un proyecto en mente o quieres colaborar, no dudes en contactarme!
@@ -30,8 +25,3 @@ Cuento con una amplia experiencia en la **creación, desarrollo y administració
 - 🌐 [Visita mi sitio web](https://rexi666.github.io/web/)
 - 🎥 [Mis Redes Sociales](https://rexi666.github.io/web/socials.html)
 - 📩 [Formulario de Contacto](https://rexi666.github.io/web/contact.html)
-
----
-<p align="center">
-  "Transformando ideas en experiencias de juego únicas."
-</p>
